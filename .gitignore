@@ -1,0 +1,27 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# IDEs
+.vscode/
+.idea/
+
+# Archives and temporary outputs
+*.zip
+results_quick/
+_smoke_test_out/
+
+# Simulation raw logs
+*.parquet
+*.jsonl
+
+# Keep CSV results and figures
+!results/
+!results/*.csv
+!results/figures/
+!results/figures/*
