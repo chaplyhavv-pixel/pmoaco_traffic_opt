@@ -83,5 +83,3 @@ pip install -r requirements.txt
 pytest tests/test_simulator.py
 python main.py --mode quick
 ```
-
-Повний текст пояснювальної записки доступний у файлі [`explanatory_note_final.md`](explanatory_note_final.md), а покрокова інструкція для GitHub/Antigravity — у [`github_antigravity_guide.md`](github_antigravity_guide.md).
